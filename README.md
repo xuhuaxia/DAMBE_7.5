@@ -12,6 +12,7 @@ DAMBE is a Windows program but with modifications so that it can be run on Mac a
 I am including the installation package in MSI format. The installation takes only a few mouse clicks in Windows. Visit the following links for installation on macOS and Linux:
 
 https://dambe.bio.uottawa.ca/DAMBE/dambe_install_mac.aspx
+
 https://dambe.bio.uottawa.ca/DAMBE/dambe_install_linux.aspx
 
 The most up-to-date version of DAMBE is distributed through https://dambe.bio.uottawa.ca, where you can also find a teaching manual of 12 computer laboratories (https://dambe.bio.uottawa.ca/software_download/LabManualDAMBE.pdf)
