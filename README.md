@@ -11,7 +11,9 @@ DAMBE is a Windows program but with modifications so that it can be run on Mac a
 
 I am including the installation package in MSI format. The installation takes only a few mouse clicks in Windows. 
 
-The most up-to-date version of DAMBE is distributed through https://dambe.bio.uottawa.ca, where you can also find a teaching manual of 12 computer laboratories (https://dambe.bio.uottawa.ca/software_download/LabManualDAMBE.pdf). However, this site may be turned off during holidays.
+On the right side of this web page, you see DAMBE_7.5 under "Releases". Clicking it will show DAMBE.msi. Right-click it and choose "Save link as" to save it to your hard drive. Windows may ask you if you really want to save it and may suggest deleting it. Choose "Keep it" to save. Double-click the file to start the installation process. Windows will again take some time to scan the file quietly for viruses. Wait for the scan to finish, and the installation process will start.
+
+The most up-to-date version of DAMBE is distributed through https://dambe.bio.uottawa.ca, where you can also find a teaching manual for 12 computer laboratories (https://dambe.bio.uottawa.ca/software_download/LabManualDAMBE.pdf). However, this site may be turned off during holidays.
 
 Visit the following links for installation on macOS and Linux:
 
