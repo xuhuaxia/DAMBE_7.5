@@ -51,3 +51,5 @@ Installing DAMBE by using the Porting Kit (Free):
    3) Double-click to launch DAMBE independently of Porting Kit.
 ----------------------------------
 The most up-to-date version of DAMBE is distributed through https://dambe.bio.uottawa.ca, where you can also find a teaching manual for 12 computer laboratories (https://dambe.bio.uottawa.ca/software_download/LabManualDAMBE.pdf). However, this site may be turned off during holidays or when some bad computer viruses are circulating.
+
+Feel free to contact me (Prof. Xia, University of Ottawa) at xxia@uottawa.ca if you encounter any problems.
