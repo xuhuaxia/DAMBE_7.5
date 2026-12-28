@@ -10,6 +10,7 @@ Please cite it when you use it. Thank you.
 DAMBE is a Windows program but with modifications so that it can be run on Mac and Linux computers through WINE.
 
 **Installation on Windows:**
+
 On the right side of this web page, you see DAMBE_7.5 under "Releases". Clicking it will show DAMBE.msi. Right-click it and choose "Save link as" to save it to your hard drive. Windows may ask you if you really want to save it and may suggest deleting it. Choose "Keep it" to save. Double-click the file to start the installation process. Windows will again take some time to scan the file quietly for viruses. Wait for the scan to finish, and the installation process will start.
 
 If you have installed a previous version of DAMBE, please uninstall it before installing the new version by clicking
@@ -19,13 +20,16 @@ Start|Settings|Control Panel|Add/Remove Programs
 and proceed to remove DAMBE completely. Check C:\Windows\System32 to make sure that DllWithDialog.DLL is deleted (and manually delete it if it is not) before installing a new version of DAMBE.
 
 **Installation on Linux:**
+
 DAMBE needs Wine to run on Linux. It takes 10-20 minutes to get DAMBE running on a Linux machine.
-Click the App Store or Package Manager, and choose wine to install. After installation, you may need to run 'winecfg' in a terminal window.
-Download DAMBEX.msi to a directory. Double-click it to start the installation process.
-Once the installation is completed, you should have a DAMBE shortcut on your Desktop. Click it to run.
+1. Click the App Store or Package Manager, and choose wine to install. After installation, you may need to run 'winecfg' in a terminal window.
+2. Download DAMBEX.msi to a directory. Double-click it to start the installation process.
+3. Once the installation is completed, you should have a DAMBE shortcut on your Desktop. Click it to run.
 
 **Installation on macOS (both Intel-based MACs and new ones with Apple silicon chips):**
+
 Installing DAMBE by using the Porting Kit (Free):
+
 1. Download DAMBEX.msi. Save it in an easily accessible folder (Downloads, Desktop, etc.).
 2. Download and install Porting Kit (https://www.portingkit.com/download)
    1) Double-click Porting Kit and drag Porting Kit.app into Applications
@@ -42,8 +46,8 @@ Installing DAMBE by using the Porting Kit (Free):
    7) You finally reach the "Success" dialog. PortingKit will show a clickable icon labelled "DAMBE".
    8) Click DAMBE → the program will start (after a short delay). Test key functions of DAMBE to verify proper operation.
 4. (Optional): Run DAMBE without opening Porting Kit
-Right-click the installed DAMBE in Porting Kit → Export App (or Create Shortcut)
-Place the exported .app in /Applications
-Double-click to launch DAMBE independently of Porting Kit.
+   1) Right-click the installed DAMBE in Porting Kit → Export App (or Create Shortcut)
+   2) Place the exported .app in /Applications
+   3) Double-click to launch DAMBE independently of Porting Kit.
 ----------------------------------
 The most up-to-date version of DAMBE is distributed through https://dambe.bio.uottawa.ca, where you can also find a teaching manual for 12 computer laboratories (https://dambe.bio.uottawa.ca/software_download/LabManualDAMBE.pdf). However, this site may be turned off during holidays or when some bad computer viruses are circulating.
