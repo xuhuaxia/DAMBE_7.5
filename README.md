@@ -23,14 +23,14 @@ and proceed to remove DAMBE completely. Check C:\Windows\System32 to make sure t
 
 DAMBE needs Wine to run on Linux. It takes 10-20 minutes to get DAMBE running on a Linux machine.
 1. Click the App Store or Package Manager, and choose wine to install. After installation, you may need to run 'winecfg' in a terminal window.
-2. Download DAMBEX.msi to a directory. Double-click it to start the installation process.
+2. Click 'DAMBE_7.5' on the right and download DAMBEX.msi to a directory. Double-click it to start the installation process.
 3. Once the installation is completed, you should have a DAMBE shortcut on your Desktop. Click it to run.
 
 **Installation on macOS (both Intel-based MACs and new ones with Apple silicon chips):**
 
 Installing DAMBE by using the Porting Kit (Free):
 
-1. Download DAMBEX.msi. Save it in an easily accessible folder (Downloads, Desktop, etc.).
+1. Click 'DAMBE_7.5' on the right and download DAMBEX.msi. Save it in an easily accessible folder (Downloads, Desktop, etc.).
 2. Download and install Porting Kit (https://www.portingkit.com/download)
    1) Double-click Porting Kit and drag Porting Kit.app into Applications
    2) Launch Porting Kit to initialize.
